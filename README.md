@@ -77,8 +77,10 @@ method it checks that
 
 - every sample certified for a mode was generated in that mode (the true hidden mode at the sample time),
 - the logged certified barrier bound is never below the barrier recomputed from the logged state,
-- the state stays in the safe set at every grid point,
-- the runtime certificate is never lost and the reserve stays nonnegative.
+- the state stays in the safe set and the reserve stays nonnegative at every grid point before t_f (the guarantees
+  hold on [t0, t_f)),
+- the runtime certificate is never lost (t_f = None), except in the eta sweep (`curve_*` cases), which is designed
+  to find where the certificate is lost; the paper reports those losses.
 
 ## Numerical scope
 

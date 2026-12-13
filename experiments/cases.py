@@ -47,7 +47,7 @@ CASES = {
     # no_coupling_cons
     "single_expert_nocpl_cons": dict(**OURS, **CONS, single_expert=True, couple=False),
     # experts without the certified supervisor (static threshold chosen on DEV by dev_select_static.py)
-    "static_et": dict(**OURS, policy="static_et", et_c1=0.0, et_c0=0.3),
+    "static_et": dict(**OURS, policy="static_et", et_c1=0.0, et_c0=0.2),
     # comparators
     "hart_pilstm": dict(policy="hart", **COMP),
     "pan_cel": dict(policy="cel", cel_kw=CEL, **COMP),
