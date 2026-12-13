@@ -1,0 +1,16 @@
+[project]
+name = "lace-pi-lstm"
+version = "1.0.0"
+description = "Simulation code for Learning-Aware Event-Triggered PI-LSTM Control Under Hidden Regime Switching"
+readme = "README.md"
+license = "MIT"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy==2.5.4",
+    "scipy==1.18.1",
+    "matplotlib==3.11.2",
+    "quadprog==0.1.14",
+]
+
+[tool.uv]
+package = false
